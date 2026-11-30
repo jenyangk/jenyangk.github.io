@@ -38,6 +38,9 @@ export default function App() {
         if (!el) continue;
         if (el.offsetTop - 96 <= scrollY) current = id;
       }
+      // The last section is too short to reach the header line.
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      if (scrollY > 0 && scrollY >= maxScroll - 2) current = SECTIONS[SECTIONS.length - 1];
       setActiveSection(current);
     };
 
@@ -76,7 +79,7 @@ export default function App() {
       <AsciiCanvas />
       <StickyHeader activeSection={activeSection} onNavigate={scrollTo} />
 
-      <main className="relative z-10 mx-auto max-w-2xl px-4">
+      <main className="relative z-10 mx-auto max-w-6xl px-4 md:px-8">
         <Hero mascotRef={mascotRef} mood={mascotMood} />
         <About />
         <Skills />
@@ -85,12 +88,12 @@ export default function App() {
         <Reading />
         <Contact mascotRef={mascotRef} />
 
-        <footer className="flex items-center justify-between border-t border-border-subtle pb-10 pt-6 text-text-muted">
-          <p className="font-mono text-[10px]">© 2026 Andy Koh</p>
+        <footer className="flex items-center justify-between border-t border-border pb-10 pt-5 text-text-muted">
+          <p className="font-mono text-xs">© 2026 Andy Koh</p>
           <button
             type="button"
             onClick={() => scrollTo("top")}
-            className="font-mono text-[10px] transition-colors hover:text-text cursor-pointer"
+            className="font-mono text-xs transition-colors hover:text-text cursor-pointer"
           >
             Back to top ↑
           </button>

@@ -1,3 +1,5 @@
+import { Section } from "@/components/section";
+
 type Tier = 1 | 2 | 3;
 
 const TIER_GLYPH: Record<Tier, string> = { 1: "█", 2: "▓", 3: "▒" };
@@ -23,33 +25,31 @@ const TIERS: { tier: Tier; label: string; items: string[] }[] = [
 
 export function Skills() {
     return (
-        <section id="skills" className="mb-24 scroll-mt-20">
-            <h2 className="font-serif text-2xl font-bold text-text mb-6">
-                Skills
-            </h2>
-
-            <div className="space-y-2 font-mono text-sm leading-relaxed">
+        <Section id="skills" title="Skills">
+            <dl className="divide-y divide-border-subtle border-b border-border-subtle">
                 {TIERS.map(({ tier, label, items }) => (
-                    <p key={label}>
-                        <span
-                            aria-hidden="true"
-                            className="mr-2"
-                            style={{ opacity: TIER_OPACITY[tier] }}
-                        >
-                            {TIER_GLYPH[tier]}
-                        </span>
-                        <span className="text-text-muted">{label}: </span>
-                        <span style={{ opacity: TIER_OPACITY[tier] }}>
-                            {items.join(", ")}
-                        </span>
-                    </p>
+                    <div
+                        key={label}
+                        className="grid gap-x-8 gap-y-2 py-5 first:pt-0 sm:grid-cols-[1fr_3fr]"
+                    >
+                        <dt className="font-mono text-xs leading-7 text-text-muted">
+                            <span
+                                aria-hidden="true"
+                                className="mr-2 text-accent-strong"
+                                style={{ opacity: TIER_OPACITY[tier] }}
+                            >
+                                {TIER_GLYPH[tier].repeat(4 - tier)}
+                            </span>
+                            {label}
+                        </dt>
+                        <dd className="text-lg leading-7 text-text">{items.join(", ")}</dd>
+                    </div>
                 ))}
-            </div>
-
-            <p className="mt-5 max-w-[65ch] text-sm text-text-muted leading-relaxed">
+            </dl>
+            <p className="mt-6 max-w-[60ch] text-sm leading-relaxed text-text-muted">
                 Underneath all of it: real-time telemetry, edge computing,
                 distributed systems, event-driven design, observability.
             </p>
-        </section>
+        </Section>
     );
 }

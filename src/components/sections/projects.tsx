@@ -1,3 +1,4 @@
+import { Section } from "@/components/section";
 import { useEffect, useState } from "react";
 import { Github, ExternalLink } from "lucide-react";
 
@@ -99,14 +100,11 @@ function VoteCount() {
 
 export function Projects() {
     return (
-        <section id="projects" className="mb-24 scroll-mt-20">
-            <h2 className="font-serif text-2xl font-bold text-text mb-8">
-                Projects
-            </h2>
+        <Section id="projects" title="Projects">
 
             <article>
-                <h3 className="font-bold text-text text-lg">muniee</h3>
-                <p className="mt-2 max-w-[65ch] text-sm text-text-muted leading-relaxed">
+                <h3 className="font-serif text-3xl font-normal text-text">muniee</h3>
+                <p className="mt-2 max-w-[65ch] text-base text-text-muted leading-relaxed">
                     A set of small, single-purpose webtools I use all the time.
                     No signup, no servers, no tracking. Includes sweep (batch
                     QR scanner), timeformats (one moment across 27 time
@@ -147,12 +145,12 @@ export function Projects() {
                 </div>
             </article>
 
-            <article className="mt-8">
+            <article className="mt-10 border-t border-border-subtle pt-10">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                    <h3 className="font-bold text-text text-lg">DouDou</h3>
+                    <h3 className="font-serif text-3xl font-normal text-text">DouDou</h3>
                     <VoteCount />
                 </div>
-                <p className="mt-2 max-w-[65ch] text-sm text-text-muted leading-relaxed">
+                <p className="mt-2 max-w-[65ch] text-base text-text-muted leading-relaxed">
                     Photo voting for friend groups. Friends vote on photos in
                     real time through a multi-phase workflow.
                 </p>
@@ -187,6 +185,6 @@ export function Projects() {
                     </a>
                 </div>
             </article>
-        </section>
+        </Section>
     );
 }

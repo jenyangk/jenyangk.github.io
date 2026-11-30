@@ -1,3 +1,5 @@
+import { Section } from "@/components/section";
+
 interface ExperienceEntry {
     role: string;
     company: string;
@@ -58,30 +60,23 @@ const ENTRIES: ExperienceEntry[] = [
 
 export function Experience() {
     return (
-        <section id="experience" className="mb-24 scroll-mt-20">
-            <h2 className="font-serif text-2xl font-bold text-text mb-8">
-                Experience
-            </h2>
-
-            <div className="space-y-12">
+        <Section id="experience" title="Experience">
+            <div className="divide-y divide-border-subtle">
                 {ENTRIES.map((entry) => (
-                    <article key={`${entry.company}-${entry.role}`}>
-                        <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 mb-3">
-                            <h3 className="font-bold text-text">
+                    <article
+                        key={`${entry.company}-${entry.role}`}
+                        className="grid gap-x-8 gap-y-4 py-10 first:pt-0 last:pb-0 lg:grid-cols-[2fr_3fr]"
+                    >
+                        <div>
+                            <h3 className="font-serif text-xl font-normal leading-snug text-text">
                                 {entry.role}
-                                <span className="font-normal text-text-muted"> · {entry.company}</span>
                             </h3>
-                            <span className="font-mono text-xs text-text-muted">
-                                {entry.dates}
-                            </span>
+                            <p className="mt-1 text-sm text-text">{entry.company}</p>
+                            <p className="mt-3 font-mono text-xs text-text-muted">{entry.dates}</p>
                         </div>
-
-                        <ul className="space-y-1.5">
+                        <ul className="max-w-[65ch] space-y-3 lg:pt-1">
                             {entry.bullets.map((bullet) => (
-                                <li
-                                    key={bullet}
-                                    className="text-sm text-text-muted leading-relaxed pl-4 relative before:content-['·'] before:absolute before:left-0 before:text-text"
-                                >
+                                <li key={bullet} className="text-sm leading-relaxed text-text-muted">
                                     {bullet}
                                 </li>
                             ))}
@@ -89,6 +84,6 @@ export function Experience() {
                     </article>
                 ))}
             </div>
-        </section>
+        </Section>
     );
 }
