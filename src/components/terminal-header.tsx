@@ -19,7 +19,7 @@ export function StickyHeader({ activeSection, onNavigate }: StickyHeaderProps) {
             className="fixed top-0 left-0 right-0 z-40 border-b border-border-subtle"
             style={{ backgroundColor: "var(--header-bg)", backdropFilter: "blur(8px)" }}
         >
-            <div className="mx-auto flex h-14 max-w-2xl items-center px-4">
+            <div className="mx-auto flex h-14 max-w-6xl items-center px-4 md:px-8">
                 <nav
                     className="flex items-center gap-2.5 sm:gap-5"
                     aria-label="Main"

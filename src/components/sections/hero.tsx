@@ -7,34 +7,30 @@ interface HeroProps {
 
 export function Hero({ mascotRef, mood = "default" }: HeroProps) {
     return (
-        <section className="pt-28 pb-20">
-            <div className="mb-6">
-                <KaomojiMascot
-                    ref={mascotRef}
-                    mood={mood}
-                    className="text-5xl md:text-6xl text-text"
-                />
-            </div>
-            <h1 className="font-serif text-5xl md:text-6xl font-bold text-text leading-tight">
+        <section className="pt-28 md:pt-32">
+            <KaomojiMascot
+                ref={mascotRef}
+                mood={mood}
+                className="text-4xl md:text-5xl text-text"
+            />
+            <h1 className="mt-10 whitespace-nowrap font-serif text-[clamp(3.75rem,19vw,14.5rem)] font-normal leading-[0.95] tracking-[-0.03em] text-text">
                 Andy Koh
             </h1>
-            <p className="mt-3 text-lg font-medium text-text">
-                Full-stack software engineer
-            </p>
-            <p className="mt-4 max-w-[65ch] text-base text-text-muted leading-relaxed">
+            <div className="mt-8 grid gap-x-8 gap-y-3 border-t border-border py-4 font-mono text-xs text-text sm:grid-cols-[1fr_1fr_auto] md:grid-cols-[calc(25%-0.5rem)_1fr_auto] md:mt-12">
+                <p>Full-stack software engineer</p>
+                <p className="text-text-muted">Edmonton, Canada</p>
+                <p className="sm:text-right">
+                    <a
+                        href="/Andy_Koh_Resume.pdf"
+                        download="Andy_Koh_Resume.pdf"
+                        className="underline decoration-border-subtle underline-offset-4 transition-colors hover:decoration-text"
+                    >
+                        Resume ↓
+                    </a>
+                </p>
+            </div>
+            <p className="max-w-[18ch] pt-16 pb-24 font-serif text-4xl leading-[1.1] text-text text-balance md:ml-[calc(25%+1.5rem)] md:pt-24 md:pb-36 md:text-6xl">
                 Good systems are the ones you stop noticing.
-            </p>
-            <p className="mt-6 font-mono text-xs text-text-muted">
-                Edmonton, Canada · Open to Singapore
-            </p>
-            <p className="mt-4 font-mono text-xs">
-                <a
-                    href="/Andy_Koh_Resume.pdf"
-                    download="Andy_Koh_Resume.pdf"
-                    className="inline-flex items-center gap-1.5 text-text underline decoration-border-subtle underline-offset-4 hover:decoration-text transition-colors"
-                >
-                    Resume ↓
-                </a>
             </p>
         </section>
     );

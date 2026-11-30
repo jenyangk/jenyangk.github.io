@@ -10,7 +10,11 @@ _Software Engineer with 5+ years building full-stack IoT and edge platforms acro
 
 ## Experience
 
-**Software Engineer II** | Latium Technologies | Feb 2025 – Present
+**Enterprise Intelligence Developer** | PCL Construction | Nov 2026 – Present
+
+- Working with Copilot Studio, Microsoft Fabric, and Microsoft Foundry
+
+**Software Engineer II** | Latium Technologies | Feb 2025 – Nov 2026
 
 - Technical lead for a 4-engineer team building an industrial IoT platform for real-time equipment monitoring; owned architecture and end-to-end delivery, scaling deployment to 200+ production sites with 225% YoY site growth
 - Redesigned and scaled the IoT telemetry pipeline across 200+ sites and ~3,000 sensors with batching, parallel processing, and backpressure controls, reliably processing 2M+ events/day at ~300ms p95 latency from ingestion to user-visible data
@@ -19,7 +23,7 @@ _Software Engineer with 5+ years building full-stack IoT and edge platforms acro
 - Mentored 5 engineers to ship production feature PRs within one week through 1:1 pairing and live walkthroughs; authored architecture documentation adopted as the standard onboarding resource for all new hires
 - Rebuilt the team's deployment process with feature branching, CI-enforced branch protection, and release tagging after unstable environments blocked urgent releases, cutting hotfix ship time from weeks to days and establishing a weekly deployment cadence
 
-**Lead Developer** | Eagles Communications | Mar 2026 – Present
+**Lead Developer** | Eagles Communications | Mar 2026 – Dec 2026
 
 - Owned end-to-end delivery of a mobile-first web application with a self-service CMS, enabling 5 non-technical staff to publish independently and cutting content-update turnaround from days to minutes
 - Redesigned media delivery architecture using Next.js, Cloudflare CDN, and headless CMS, cutting TTFB by 62% and reducing page weight ~85%
@@ -49,7 +53,7 @@ _Software Engineer with 5+ years building full-stack IoT and edge platforms acro
 
 **Systems:** Distributed systems, edge computing, event-driven architecture, serverless, REST APIs, real-time telemetry pipelines, pub/sub messaging, high availability, observability, IoT integration, CI/CD
 
-**AI/Tooling:** AI-assisted development, agentic workflows, LLM applications, developer productivity tooling
+**AI/Tooling:** Copilot Studio, Microsoft Fabric, Microsoft Foundry, AI-assisted development, agentic workflows, LLM applications, developer productivity tooling
 
 ## Education
 

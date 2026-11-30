@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Copy, Check, Github, Linkedin } from "lucide-react";
 import type { KaomojiMascotRef } from "@/components/kaomoji-mascot";
+import { Section } from "@/components/section";
 
 const EMAIL = "jenyang.koh@gmail.com";
 
@@ -39,18 +40,11 @@ export function Contact({ mascotRef }: ContactProps) {
     }, [mascotRef]);
 
     return (
-        <section id="contact" className="mb-24 scroll-mt-20">
-            <h2 className="font-serif text-2xl font-bold text-text mb-4">
-                Say hello
-            </h2>
-            <p className="max-w-[65ch] text-base text-text-muted leading-relaxed">
-                Open to interesting work in fintech, Canada or Singapore.
-            </p>
-
-            <div className="mt-6 flex flex-wrap items-center gap-3">
+        <Section id="contact" title="Say hello">
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
                 <a
                     href={`mailto:${EMAIL}`}
-                    className="font-mono text-sm text-text underline decoration-border-subtle underline-offset-4 hover:decoration-text transition-colors"
+                    className="font-serif text-[clamp(1.4rem,4.6vw,3.25rem)] leading-tight text-text underline decoration-border-subtle decoration-1 underline-offset-8 hover:decoration-text transition-colors"
                 >
                     {EMAIL}
                 </a>
@@ -58,7 +52,7 @@ export function Contact({ mascotRef }: ContactProps) {
                     type="button"
                     onClick={copyEmail}
                     aria-label="Copy email address"
-                    className="inline-flex h-7 w-7 items-center justify-center border border-border-subtle text-text-muted hover:text-text transition-colors cursor-pointer"
+                    className="inline-flex h-11 w-11 items-center justify-center border border-border-subtle text-text-muted hover:text-text transition-colors cursor-pointer"
                 >
                     {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
                 </button>
@@ -72,7 +66,7 @@ export function Contact({ mascotRef }: ContactProps) {
                 </span>
             </div>
 
-            <div className="mt-6 flex gap-5">
+            <div className="mt-8 flex gap-6">
                 <a
                     href="https://github.com/jenyangk"
                     target="_blank"
@@ -92,6 +86,6 @@ export function Contact({ mascotRef }: ContactProps) {
                     LinkedIn
                 </a>
             </div>
-        </section>
+        </Section>
     );
 }
