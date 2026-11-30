@@ -7,7 +7,7 @@ const TIERS: { tier: Tier; label: string; items: string[] }[] = [
     {
         tier: 1,
         label: "daily",
-        items: ["TypeScript", "React", "Go", "C#", "Azure"],
+        items: ["TypeScript", "React", "Go", "C#", "Azure", "Copilot Studio", "Microsoft Fabric", "Microsoft Foundry"],
     },
     {
         tier: 2,

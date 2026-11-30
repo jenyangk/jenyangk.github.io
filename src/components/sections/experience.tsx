@@ -7,9 +7,17 @@ interface ExperienceEntry {
 
 const ENTRIES: ExperienceEntry[] = [
     {
+        role: "Enterprise Intelligence Developer",
+        company: "PCL Construction",
+        dates: "Nov 2026 – Present",
+        bullets: [
+            "Back at PCL, working with Copilot Studio, Microsoft Fabric, and Microsoft Foundry",
+        ],
+    },
+    {
         role: "Software Engineer II",
         company: "Latium Technologies",
-        dates: "Feb 2025 – Present",
+        dates: "Feb 2025 – Nov 2026",
         bullets: [
             "Technical lead for a 4-engineer team; scaled deployment to 200+ production sites with 2× YoY growth",
             "Re-architected the telemetry pipeline: batching, parallel processing, and backpressure. It processes 2M+ events/day at p95 ~300ms from sensor to user-visible data",
@@ -20,7 +28,7 @@ const ENTRIES: ExperienceEntry[] = [
     {
         role: "Lead Developer",
         company: "Eagles Communications",
-        dates: "Mar 2026 – Present",
+        dates: "Mar 2026 – Dec 2026",
         bullets: [
             "Cut TTFB 62% by redesigning media delivery with Next.js, Cloudflare CDN, and a headless CMS, reducing page weight ~85%",
             "Built a self-service CMS that lets 5 non-technical staff publish independently, cutting content-update turnaround from days to minutes",

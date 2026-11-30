@@ -25,7 +25,7 @@ export function Hero({ mascotRef, mood = "default" }: HeroProps) {
                 Good systems are the ones you stop noticing.
             </p>
             <p className="mt-6 font-mono text-xs text-text-muted">
-                Edmonton, Canada · Open to Singapore
+                Edmonton, Canada
             </p>
             <p className="mt-4 font-mono text-xs">
                 <a

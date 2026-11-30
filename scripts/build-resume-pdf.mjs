@@ -36,7 +36,7 @@ const CSS = `  /* ATS-friendly: single column, simple serif/sans, no columns, no
   body {
     font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
     font-size: 9pt;
-    line-height: 1.25;
+    line-height: 1.23;
     color: #111;
     margin: 0;
   }
@@ -56,7 +56,7 @@ const CSS = `  /* ATS-friendly: single column, simple serif/sans, no columns, no
     letter-spacing: 1px;
     border-bottom: 1.6px solid #bbbcb6;
     padding-bottom: 2px;
-    padding-top: 6px;
+    padding-top: 4px;
     margin: 6px 0 3px;
     color: #222;
   }
@@ -66,8 +66,8 @@ const CSS = `  /* ATS-friendly: single column, simple serif/sans, no columns, no
     color: #000;
   }
   p { margin: 1px 0; }
-  ul { margin: 2px 4px 3px 0; padding-left: 15px; padding-bottom: 4px }
-  li { margin: 1.5px 0; }
+  ul { margin: 2px 4px 3px 0; padding-left: 15px; padding-bottom: 2px }
+  li { margin: 0.5px 0; }
   strong { font-weight: 600; }
   a { color: #111; text-decoration: underline; }
   .url { color: #444; font-size: 8.5pt; }

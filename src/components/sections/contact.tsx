@@ -43,10 +43,6 @@ export function Contact({ mascotRef }: ContactProps) {
             <h2 className="font-serif text-2xl font-bold text-text mb-4">
                 Say hello
             </h2>
-            <p className="max-w-[65ch] text-base text-text-muted leading-relaxed">
-                Open to interesting work in fintech, Canada or Singapore.
-            </p>
-
             <div className="mt-6 flex flex-wrap items-center gap-3">
                 <a
                     href={`mailto:${EMAIL}`}
