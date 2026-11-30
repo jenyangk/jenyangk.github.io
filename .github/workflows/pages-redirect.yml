@@ -1,0 +1,37 @@
+# Run once, by hand, after jenyangkoh.com is served by Cloudflare and the custom
+# domain has been removed under Settings > Pages. It replaces the old site at
+# jenyangk.github.io with a redirect.
+name: Replace GitHub Pages with a redirect
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  redirect:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refuse while Pages still owns the custom domain
+        run: |
+          cname=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.cname // ""')
+          if [ -n "$cname" ]; then
+            echo "::error::Pages still has $cname configured; the redirect would loop."
+            exit 1
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: cp .github/pages-redirect/index.html .github/pages-redirect/404.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .github/pages-redirect
+      - uses: actions/deploy-pages@v4

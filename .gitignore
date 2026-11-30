@@ -207,3 +207,6 @@ scripts/*
 .agents/
 .openchamber/
 .claude/
+
+# Wrangler
+.wrangler/
