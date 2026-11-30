@@ -6,8 +6,7 @@
   // Assets-only Worker: Cloudflare serves the Vite build directly, no script runs.
   "assets": {
     "directory": "./dist"
-  }
-  // Cutover: add a comma above and uncomment. In CI this replaces the GitHub Pages
-  // A records for the apex without prompting. MX and SPF records are not affected.
-  // "routes": [{ "pattern": "jenyangkoh.com", "custom_domain": true }]
+  },
+  // In CI this claims the apex DNS record without prompting. MX and SPF are not affected.
+  "routes": [{ "pattern": "jenyangkoh.com", "custom_domain": true }]
 }
