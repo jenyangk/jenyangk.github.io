@@ -29,7 +29,7 @@
         "puppeteer-core": "25.4.0",
         "tailwindcss": "4.3.3",
         "typescript": "5.2.2",
-        "vite": "6.4.5",
+        "vite": "6.4.6",
         "wrangler": "4.169.1"
     }
 }
